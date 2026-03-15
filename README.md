@@ -1,2 +1,0 @@
-# donate
-Bantu Saluran Ini
